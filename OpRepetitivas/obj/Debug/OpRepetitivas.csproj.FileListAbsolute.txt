@@ -1,0 +1,8 @@
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\bin\Debug\OpRepetitivas.exe.config
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\bin\Debug\OpRepetitivas.exe
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\bin\Debug\OpRepetitivas.pdb
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\obj\Debug\OpRepetitivas.csproj.AssemblyReference.cache
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\obj\Debug\OpRepetitivas.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\obj\Debug\OpRepetitivas.exe
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\obj\Debug\OpRepetitivas.pdb
+C:\Users\UCLAB516\Documents\FunAkg-6414\OpRepetitivas\OpRepetitivas\obj\Debug\OpRepetitivas.exe.config
